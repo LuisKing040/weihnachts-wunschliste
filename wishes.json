@@ -1,0 +1,49 @@
+[
+  { "name": "Auf der Piste", "items": [
+    { "id": "ski", "title": "Ski: Head Supershape", "sub": "Länge ca. 170 cm, vorher klären", "opts": [
+      { "n": "e-Speed neu, Modell 2024 mit Bindung PRD 12, Montage gratis", "p": 429.90, "ps": "429,90 €", "nt": "Händler sport-robl (AT), plus 29,90 € Versand", "u": "https://www.head.com/en/product/supershape-e-speed-313325-set" },
+      { "n": "e-Speed Premium gebraucht, 170 cm, mit Bindung", "p": 339, "ps": "339 €", "nt": "second-ski, gewerblich, plus 14,99 € Versand. Preisvorschlag möglich.", "u": "https://www.ebay.de/itm/117196283449" },
+      { "n": "i.Speed gebraucht, 170 cm, mit Bindung (Vorgängermodell)", "p": 189, "ps": "189 €", "nt": "second-ski, gewerblich, plus 14,99 € Versand. Budget-Variante, Preisvorschlag möglich.", "u": "https://www.ebay.de/itm/117407033077" }
+    ]},
+    { "id": "tasche", "title": "Skitasche mit Rollen", "sub": "Such dir eine von drei Taschen aus", "opts": [
+      { "n": "Untrakt Ski Roller Tasche, Tintenblau", "p": 79.99, "ps": "79,99 €", "nt": "Ausziehbar von 175 bis 195 cm, statt 205 € reduziert bei Sportpursuit. Verkauft sich schnell.", "u": "https://www.sportpursuit.de/catalog/product/view/id/4331653" },
+      { "n": "Völkl Rolling Double Ski Bag 185 cm, grau", "p": 134.99, "ps": "134,99 €", "nt": "Skitreff, plus Versand. Im Black Winter Sale 10 % extra im Warenkorb.", "u": "https://www.skitreff.de/voelkl-rolling-double-ski-bag-185cm-skitasche-mit-rollen-grau-143106-798231" },
+      { "n": "Armada Stibbs 4 Pair Ski Roller, black afterglow", "nt": "Snowleader. Platz für 4 Paar Ski, Preis im Shop.", "u": "https://www.snowleader.de/de/stibbs-4-pair-ski-roller-black-afterglow-ARMA00473.html" }
+    ]},
+    { "id": "panzer", "title": "Rückenprotektor", "sub": "Zum Skifahren", "opts": [
+      { "n": "Ski-Protektoren für Herren", "nt": "Auswahl bei Bergfreunde, Größe vorher klären", "u": "https://www.bergfreunde.de/ski-protektoren/fuer--maenner/" }
+    ]},
+    { "id": "brille", "title": "Sport-Sonnenbrille", "sub": "Schildbrille, matt schwarz", "opts": [
+      { "n": "Oakley Sphaera Strike OO9531, neu", "p": 128.47, "ps": "128,47 €", "nt": "Händler in DE, Versand und Rückversand gratis. Die sicherste Wahl.", "u": "https://www.oakley.com/en-us/category/sunglasses/sport" },
+      { "n": "Oakley Sphaera 9403-0536, matt schwarz, Prizm polarisiert, gebraucht", "p": 124.99, "ps": "124,99 €", "nt": "Gewerblicher Verkäufer, plus 12,99 € Versand", "u": "https://www.ebay.de/itm/189032979653" },
+      { "n": "Oakley Sutro Lite, schwarz, Prizm, gebraucht", "p": 75, "ps": "75 €", "nt": "Privatverkäufer, plus 6,19 € Versand. Ähnlicher Look, günstiger.", "u": "https://www.ebay.de/itm/267849068518" }
+    ]},
+    { "id": "hestra", "title": "Dicke Handschuhe: Hestra Heli Ski", "sub": "Leder, mit Stulpe. Größe vorher klären", "opts": [
+      { "n": "Hestra Army Leather Heli 3 Finger, dark blue, neu", "p": 107, "ps": "107 €", "nt": "aktivwinter, auf Lager, Größen 8 bis 11", "u": "https://aktivwinter.de/hestra-army-leather-heli-3-finger-skihandschuhe-dark-blue" },
+      { "n": "Hestra Army Leather Heli Ski, 5 Finger, neu", "p": 122.35, "ps": "122,35 €", "nt": "Händler sportexpress, Versand gratis. Link schickt Luis." },
+      { "n": "Hestra Army Leather Heli Ski gebraucht", "nt": "Auswahl bei eBay, ab ca. 45 €. Größe vorher klären und dann nach Größe filtern.", "u": "https://www.ebay.de/sch/i.html?_nkw=hestra+army+leather+heli+ski&LH_ItemCondition=3000&_sop=15" }
+    ]},
+    { "id": "duenn", "title": "Dünne Handschuhe", "sub": "Zum Drunterziehen oder für den Übergang. Größe vorher klären", "opts": [
+      { "n": "Arc’teryx Venta, neu, Dk Stratus", "p": 80, "ps": "80 €", "nt": "Direkt bei Arc’teryx", "u": "https://arcteryx.com/de/de/shop/venta-glove-9934?colour=15213" },
+      { "n": "Arc’teryx Venta gebraucht", "p": 53, "ps": "ab ca. 53 €", "nt": "Auswahl bei eBay. Größe vorher klären und dann nach Größe filtern.", "u": "https://www.ebay.de/sch/i.html?_nkw=arcteryx+venta+glove&LH_ItemCondition=3000&_sop=15" },
+      { "n": "Unterziehhandschuhe von Bergfreunde", "nt": "Liner verschiedener Marken", "u": "https://www.bergfreunde.de/handschuhe/konstruktion--unterziehhandschuhe/" }
+    ]},
+    { "id": "socken", "title": "Skisocken", "sub": "Gern mehrere Paar", "opts": [
+      { "n": "Falke SK7 Race Herren Kniestrümpfe, schwarz", "nt": "Größe bei Luis erfragen, Preis im Shop", "u": "https://www.falke.com/de_de/p/sk7-race-herren-skiing-kniestruempfe/16101_3000/" },
+      { "n": "Andere Skisocken für Herren", "nt": "Auswahl bei Bergfreunde", "u": "https://www.bergfreunde.de/skisocken/fuer--maenner/" }
+    ]}
+  ]},
+  { "name": "Warm halten", "items": [
+    { "id": "helium", "title": "Peak Performance Helium Hybrid Jacke", "sub": "Daunenjacke mit Kapuze", "opts": [
+      { "n": "Helium Hybrid Hooded Jacket bei Ski-Outlet", "nt": "Größe und Farbe bei Luis erfragen, Preis im Shop", "u": "https://www.ski-outlet.de/helium-hybrid-hooded-jacket-men.html" }
+    ]},
+    { "id": "fleece", "title": "Fleeceweste", "sub": "Decathlon MH100, schwarz", "opts": [
+      { "n": "Fleeceweste Herren MH100, schwarz", "nt": "Größe bei Luis erfragen, Preis im Shop", "u": "https://www.decathlon.de/p/fleeceweste-herren-wandern-mh100-schwarz/12483/c1c344m8189216" }
+    ]}
+  ]},
+  { "name": "Für jeden Tag", "items": [
+    { "id": "pulli", "title": "Peak Performance Pullover, schwarz", "sub": "", "opts": [
+      { "n": "Pullover und Sweats bei SportScheck", "u": "https://www.sportscheck.com/peak-performance/pullover-sweats/" }
+    ]}
+  ]}
+]

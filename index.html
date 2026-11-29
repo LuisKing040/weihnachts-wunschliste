@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luis' Wunschzettel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night:#0b3326; --night2:#124a37; --cream:#f6ecd6; --paper:#fbf5e6; --red:#b3202f; --red-d:#8e1824;
+    --pine:#1f6b4a; --pine-d:#14543a; --gold:#e8b84a; --ink:#2a1a14; --ink-soft:#6a5646;
+    --head:"Young Serif",Georgia,serif; --body:"Nunito Sans",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--night);color:var(--cream);font-family:var(--body);font-size:1.0625rem;line-height:1.5;
+    background-image:radial-gradient(circle at 20% 10%,#ffffff0d 0 2px,transparent 3px),radial-gradient(circle at 70% 60%,#ffffff0a 0 2px,transparent 3px);
+    background-size:90px 90px,130px 130px}
+  #snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:6}
+
+  /* Szene oben */
+  .scene{position:relative;height:250px;overflow:hidden;background:var(--night)}
+  .scene>svg.bg{position:absolute;inset:0;width:100%;height:100%}
+  .bulb{animation:tw 2.8s ease-in-out infinite}
+  .b2{animation-delay:.9s}.b3{animation-delay:1.8s}
+  @keyframes tw{50%{opacity:.35}}
+  .sleigh{position:absolute;top:34px;left:0;width:260px;color:var(--cream);transform:translateX(-300px);animation:fly 32s linear infinite}
+  @keyframes fly{
+    0%{transform:translate(-300px,14px)}
+    8%{transform:translate(28vw,-4px)}
+    17%{transform:translate(62vw,10px)}
+    27%,100%{transform:translate(calc(100vw + 40px),-2px)}
+  }
+
+  .wrap{max-width:700px;margin:0 auto;padding:0 18px}
+  h1{font-family:var(--head);font-weight:400;font-size:clamp(2.3rem,10vw,3.4rem);line-height:1.05;margin:22px 0 10px}
+  .lede{margin:0 0 16px;max-width:32em;color:#e9dfc6}
+  .days{display:inline-block;background:var(--cream);color:var(--red-d);font-weight:700;border-radius:99px;padding:5px 14px;margin:0 0 16px;font-size:.98rem}
+  .top{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+
+  .btn{font-family:var(--body);font-weight:700;font-size:1.02rem;border:0;border-radius:99px;padding:11px 20px;min-height:46px;cursor:pointer}
+  .btn.red{background:var(--red);color:var(--cream)}
+  .btn.red:hover{background:var(--red-d)}
+  .btn.line{background:transparent;color:var(--cream);border:2px solid var(--cream)}
+  .btn.ink{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+  .btn:focus-visible,.gift:focus-visible .box,#x:focus-visible,#music:focus-visible,.opt:focus-within{outline:3px solid var(--gold);outline-offset:3px}
+
+  /* Abschnitte */
+  .sec{margin-top:36px}
+  .sec h2{font-family:var(--head);font-weight:400;font-size:1.7rem;margin:0;display:flex;align-items:center;gap:12px}
+  .sec h2::after{content:"";flex:1;height:10px;background:radial-gradient(circle,var(--gold) 2.5px,transparent 3px) 0 50%/16px 10px repeat-x;opacity:.85}
+
+  .gifts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px;margin-top:8px}
+  @media(min-width:600px){.gifts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+  /* Geschenk */
+  .gift{position:relative;display:block;width:100%;padding:0;border:0;background:none;text-align:left;font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .box{position:relative;display:block;aspect-ratio:1/1.04;margin-top:34px;border-radius:5px;background-color:var(--p);
+    box-shadow:0 10px 16px #0007,inset 0 -12px 0 #0002;transition:transform .2s}
+  .gift:hover .box{transform:translateY(-3px)}
+  .box::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:15%;transform:translateX(-50%);background:var(--r)}
+  .pat0{background-image:radial-gradient(#ffffff40 2px,transparent 2.5px);background-size:14px 14px}
+  .pat1{background-image:repeating-linear-gradient(45deg,#b3202f22 0 6px,transparent 6px 14px)}
+  .pat2{background-image:radial-gradient(#e8b84a55 1.5px,transparent 2px);background-size:12px 12px}
+  .pat3{background-image:repeating-linear-gradient(90deg,#ffffff1a 0 5px,transparent 5px 12px)}
+  .pat4{background-image:repeating-linear-gradient(-45deg,#1f6b4a2a 0 6px,transparent 6px 14px)}
+  .lid{position:absolute;z-index:2;top:-14px;left:-4%;right:-4%;height:27%;border-radius:5px;background-color:var(--p);background-image:inherit;background-size:inherit;
+    box-shadow:0 5px 8px #0006;transition:transform .2s}
+  .lid::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:15.7%;transform:translateX(-50%);background:var(--r)}
+  .bow{position:absolute;z-index:3;top:-44px;left:50%;width:60px;transform:translateX(-50%);fill:var(--r);filter:drop-shadow(0 2px 2px #0005)}
+  .tagl{position:absolute;z-index:3;left:8%;right:8%;bottom:8%;top:38%;background:var(--paper);color:var(--ink);border-radius:3px;padding:8px 9px;
+    display:flex;flex-direction:column;justify-content:center;gap:2px;box-shadow:0 2px 5px #0005}
+  .tagl b{font-family:var(--head);font-weight:400;font-size:.98rem;line-height:1.2;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .tagl span{font-size:.82rem;color:var(--ink-soft);font-weight:600}
+  .gift.pop .lid{animation:lift .5s ease}
+  .gift.pop .bow{animation:lift .5s ease}
+  @keyframes lift{35%{transform:translate(-50%,-18px) rotate(-6deg)}100%{transform:translate(-50%,0)}}
+  .gift.pop .lid{animation-name:liftlid}
+  @keyframes liftlid{35%{transform:translateY(-18px) rotate(-4deg)}100%{transform:none}}
+  .sealed .box{filter:saturate(.4) brightness(.75)}
+  .sash{position:absolute;z-index:5;left:-5%;right:-5%;top:52%;transform:rotate(-7deg);background:var(--red);color:var(--cream);text-align:center;
+    font-family:var(--head);font-size:1rem;padding:4px 0;box-shadow:0 3px 8px #0008}
+  .shake{animation:shake .6s}
+  @keyframes shake{20%{transform:rotate(-4deg)}40%{transform:rotate(4deg)}60%{transform:rotate(-3deg)}80%{transform:rotate(2deg)}}
+
+  .note{margin:34px 0 0;padding:14px 16px;background:#00000030;border-left:4px solid var(--gold);border-radius:4px;font-size:.98rem}
+  footer{margin:30px 0 80px;color:#cfc3a6;font-size:.9rem}
+
+  #music{position:fixed;top:12px;right:12px;z-index:30;border:0;border-radius:99px;padding:9px 16px;min-height:44px;font-family:var(--body);font-weight:700;
+    background:var(--cream);color:var(--red-d);cursor:pointer;box-shadow:0 2px 10px #0006}
+
+  /* Anhänger = Detailansicht */
+  .veil{position:fixed;inset:0;z-index:20;background:#000b;display:none;align-items:flex-end;justify-content:center}
+  .veil.on{display:flex}
+  .sheet{position:relative;width:100%;max-width:560px;max-height:90vh;overflow:auto;background:var(--paper);color:var(--ink);border-radius:20px 20px 0 0;
+    padding:34px 20px 26px;animation:up .3s ease-out}
+  @keyframes up{from{transform:translateY(40px);opacity:0}}
+  .sheet::before{content:"";position:absolute;top:12px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--night);box-shadow:inset 0 0 0 2px var(--gold)}
+  #x{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:var(--ink);font-size:1.7rem;line-height:1;cursor:pointer}
+  .sheet h3{font-family:var(--head);font-weight:400;font-size:1.6rem;line-height:1.15;margin:6px 40px 4px 0}
+  .sub{margin:0 0 16px;color:var(--ink-soft)}
+  .opts{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .opt{display:flex;gap:12px;align-items:flex-start;background:#fff;border:2px solid #e6d9bb;border-radius:10px;padding:12px 14px;cursor:default}
+  .opt.pick{cursor:pointer}
+  .opt.sel{border-color:var(--pine);background:#eef6f0}
+  .opt input{margin-top:.35em;accent-color:var(--pine);width:20px;height:20px;flex:none}
+  .on{font-weight:700}
+  .op{display:inline-block;margin-left:8px;color:var(--red);font-family:var(--head);white-space:nowrap}
+  .nt{display:block;color:var(--ink-soft);font-size:.92rem;margin-top:2px}
+  .opt a{display:inline-block;margin-top:6px;color:var(--pine-d);font-weight:700;text-underline-offset:3px}
+  .acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+  .says{margin:0;color:var(--pine-d);font-weight:700}
+
+  @media (prefers-reduced-motion:reduce){.sleigh,.bulb,#snow{animation:none}.sleigh,#snow{display:none}.gift.pop .lid,.gift.pop .bow,.shake,.sheet{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<button id="music" type="button" aria-pressed="false">Musik an</button>
+
+<header class="scene">
+  <svg class="bg" viewBox="0 0 800 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06221a"/><stop offset="1" stop-color="#1a5a42"/></linearGradient>
+      <radialGradient id="glow"><stop offset="0" stop-color="#f6ecd6" stop-opacity=".35"/><stop offset="1" stop-color="#f6ecd6" stop-opacity="0"/></radialGradient>
+      <symbol id="fir" viewBox="0 0 20 34"><path d="M10 0 L17 13 H12.5 L19.5 25 H11 V34 H9 V25 H.5 L7.5 13 H3Z"/></symbol>
+    </defs>
+    <rect width="800" height="250" fill="url(#sky)"/>
+    <g fill="#f6ecd6">
+      <circle cx="60" cy="70" r="1.6"/><circle cx="140" cy="40" r="1.2"/><circle cx="210" cy="95" r="1.5"/><circle cx="300" cy="55" r="1.3"/>
+      <circle cx="380" cy="90" r="1.1"/><circle cx="450" cy="35" r="1.6"/><circle cx="520" cy="80" r="1.2"/><circle cx="740" cy="45" r="1.5"/>
+      <circle cx="770" cy="105" r="1.1"/><circle cx="25" cy="115" r="1.3"/><circle cx="660" cy="30" r="1.2"/><circle cx="345" cy="120" r="1"/>
+    </g>
+    <circle cx="610" cy="82" r="60" fill="url(#glow)"/><circle cx="610" cy="82" r="30" fill="#f6ecd6"/>
+    <circle cx="600" cy="74" r="5" fill="#e6d9bb"/><circle cx="620" cy="92" r="7" fill="#e6d9bb"/><circle cx="616" cy="70" r="3" fill="#e6d9bb"/>
+    <!-- Schneehügel -->
+    <path d="M0 190 Q120 140 260 176 T520 170 T800 150 V250 H0Z" fill="#cfe0d8"/>
+    <path d="M0 215 Q160 180 330 208 T640 196 T800 205 V250 H0Z" fill="#f4f8f5"/>
+    <!-- Häuschen -->
+    <g>
+      <rect x="150" y="150" width="110" height="64" fill="#a41f2d"/>
+      <path d="M140 152 L205 108 L270 152Z" fill="#f4f8f5"/><path d="M140 152 L205 108 L270 152 L262 152 L205 117 L148 152Z" fill="#7e1520"/>
+      <rect x="232" y="116" width="14" height="26" fill="#7e1520"/><rect x="230" y="112" width="18" height="6" fill="#f4f8f5"/>
+      <rect x="165" y="168" width="24" height="22" rx="2" fill="#ffd36b"/><rect x="222" y="168" width="24" height="22" rx="2" fill="#ffd36b"/>
+      <path d="M177 168 V190 M165 179 H189 M234 168 V190 M222 179 H246" stroke="#7e1520" stroke-width="2"/>
+      <rect x="196" y="176" width="18" height="38" rx="2" fill="#14543a"/><circle cx="210" cy="196" r="1.6" fill="#e8b84a"/>
+      <circle cx="205" cy="146" r="9" fill="none" stroke="#14543a" stroke-width="4"/><circle cx="205" cy="137" r="3" fill="#e8b84a"/>
+    </g>
+    <!-- Tannen -->
+    <g fill="#0d3a2a">
+      <use href="#fir" x="40" y="146" width="40" height="68"/><use href="#fir" x="84" y="168" width="26" height="44"/>
+      <use href="#fir" x="290" y="170" width="26" height="44"/><use href="#fir" x="318" y="156" width="36" height="60"/>
+      <use href="#fir" x="470" y="172" width="22" height="38"/><use href="#fir" x="740" y="164" width="30" height="50"/>
+    </g>
+    <!-- Geschmückter Baum -->
+    <g>
+      <use href="#fir" x="545" y="102" width="92" height="156" fill="#1f6b4a"/>
+      <circle cx="590" cy="138" r="4.5" fill="#b3202f"/><circle cx="575" cy="170" r="4.5" fill="#e8b84a"/><circle cx="607" cy="176" r="4.5" fill="#b3202f"/>
+      <circle cx="565" cy="202" r="4.5" fill="#b3202f"/><circle cx="595" cy="210" r="4.5" fill="#e8b84a"/><circle cx="620" cy="206" r="4.5" fill="#f6ecd6"/>
+      <path d="M592 96 l3.5 8 8.5.7-6.5 5.6 2 8.3-7.5-4.5-7.5 4.5 2-8.3-6.5-5.6 8.5-.7z" fill="#e8b84a"/>
+    </g>
+    <!-- Lichterkette -->
+    <path d="M-10 12 Q100 52 200 20 T400 24 T600 18 T810 30" stroke="#06221a" stroke-width="2" fill="none"/>
+    <g>
+      <circle class="bulb" cx="30" cy="30" r="5" fill="#b3202f"/><circle class="bulb b2" cx="80" cy="42" r="5" fill="#e8b84a"/>
+      <circle class="bulb b3" cx="130" cy="40" r="5" fill="#f6ecd6"/><circle class="bulb" cx="180" cy="28" r="5" fill="#b3202f"/>
+      <circle class="bulb b2" cx="240" cy="18" r="5" fill="#e8b84a"/><circle class="bulb b3" cx="300" cy="28" r="5" fill="#f6ecd6"/>
+      <circle class="bulb" cx="360" cy="34" r="5" fill="#b3202f"/><circle class="bulb b2" cx="420" cy="26" r="5" fill="#e8b84a"/>
+      <circle class="bulb b3" cx="480" cy="20" r="5" fill="#f6ecd6"/><circle class="bulb" cx="540" cy="22" r="5" fill="#b3202f"/>
+      <circle class="bulb b2" cx="600" cy="22" r="5" fill="#e8b84a"/><circle class="bulb b3" cx="660" cy="28" r="5" fill="#f6ecd6"/>
+      <circle class="bulb" cx="720" cy="30" r="5" fill="#b3202f"/><circle class="bulb b2" cx="775" cy="30" r="5" fill="#e8b84a"/>
+    </g>
+  </svg>
+
+  <svg class="sleigh" viewBox="-70 0 290 90" aria-hidden="true">
+    <defs>
+      <symbol id="deer" viewBox="0 0 60 50">
+        <ellipse cx="26" cy="25" rx="16" ry="8" fill="currentColor"/>
+        <path d="M38 22 L48 12 L57 14 L55 21 L46 23 L42 29Z" fill="currentColor"/>
+        <path d="M14 30 L6 42 M20 32 L17 46 M32 32 L40 43 M38 30 L48 37" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/>
+        <path d="M50 12 L48 3 M48 6 L43 3 M52 12 L56 3 M55 6 L59 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+        <path d="M10 22 L4 18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      </symbol>
+    </defs>
+    <g fill="#e8b84a"><circle cx="-8" cy="62" r="2.6" opacity=".9"/><circle cx="-24" cy="66" r="2.2" opacity=".7"/><circle cx="-40" cy="60" r="1.8" opacity=".5"/><circle cx="-56" cy="65" r="1.4" opacity=".35"/></g>
+    <g fill="currentColor">
+      <path d="M8 50 H64 C64 64 54 69 41 69 H23 C14 69 8 62 8 50Z"/>
+      <path d="M4 74 C30 80 58 78 72 64" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M24 50 C24 36 46 36 46 50Z"/><circle cx="35" cy="29" r="6.5"/><path d="M52 50 C45 34 68 32 64 50Z"/>
+    </g>
+    <path d="M28 28 L37 12 L44 27Z" fill="#c8283a"/><circle cx="37" cy="11" r="2.6" fill="#fff"/>
+    <path d="M62 48 L108 40 M62 50 L160 42" stroke="currentColor" stroke-width="1.2" fill="none"/>
+    <use href="#deer" x="100" y="22" width="54" height="45" color="#f6ecd6"/>
+    <use href="#deer" x="152" y="18" width="58" height="48" color="#f6ecd6"/>
+    <circle cx="206" cy="30" r="3.2" fill="#ff3b4e"/>
+  </svg>
+</header>
+
+<main class="wrap">
+  <h1>Luis' Wunschzettel</h1>
+  <div id="days"></div>
+  <p class="lede" id="lede"></p>
+  <div class="top" id="top"></div>
+  <div id="list"></div>
+  <p class="note" id="hint"></p>
+  <footer>Preise und Verfügbarkeit stammen von November 2026. Bitte vor dem Kauf nochmal prüfen. Größe und Farbe fragst du am besten bei Luis nach, ohne zu verraten, was du schenkst.</footer>
+</main>
+
+<div class="veil" id="veil"><div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="st"><button id="x" type="button" aria-label="Schließen">×</button><div id="sbody"></div></div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+/* ---------- Wünsche: kommen aus wishes.json ---------- */
+let SECTIONS = [];
+/* Packpapier: Papier, Schleife */
+const WRAPS = [['#b3202f','#e8b84a'],['#f1e6cf','#b3202f'],['#1f6b4a','#f6ecd6'],['#14543a','#c8283a'],['#c9a15b','#1f6b4a']];
+
+/* ---------- Helfer ---------- */
+let OWNER = false;
+let sb = null;           // Supabase-Client, bleibt null in der Luis-Ansicht
+let reserved = {};       // wish_id -> option_index, aus der Datenbank (für alle sichtbar außer Luis)
+const MY_TOKEN_KEY = 'wz-token';
+const MY_WISHES_KEY = 'wz-mine';
+function myToken(){
+  let t = localStorage.getItem(MY_TOKEN_KEY);
+  if(!t){ t = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random())+String(Math.random())).replace(/-/g,''); try { localStorage.setItem(MY_TOKEN_KEY, t); } catch(e) {} }
+  return t;
+}
+let mine = {}; // wish_id -> true, nur lokale Merkliste "das habe ich selbst reserviert"
+try { mine = JSON.parse(localStorage.getItem(MY_WISHES_KEY) || '{}'); } catch(e) {}
+function saveMine(){ try { localStorage.setItem(MY_WISHES_KEY, JSON.stringify(mine)); } catch(e) {} }
+function el(tag, cls, text){ const e = document.createElement(tag); if(cls) e.className = cls; if(text != null) e.textContent = text; return e; }
+function metaText(item){
+  const ps = item.opts.filter(o => typeof o.p === 'number');
+  let t = 'Preis im Shop';
+  if(ps.length){ const low = ps.reduce((a,b) => a.p <= b.p ? a : b); t = (item.opts.length > 1 ? 'ab ' : '') + low.ps.replace(/^ab /,''); }
+  if(item.opts.length > 1) t += ' · ' + item.opts.length + ' Varianten';
+  return t;
+}
+const BOW = '<svg class="bow" viewBox="0 0 60 36" aria-hidden="true"><path d="M30 24 C22 4 2 2 4 18 C6 30 22 28 30 24Z"/><path d="M30 24 C38 4 58 2 56 18 C54 30 38 28 30 24Z"/><path d="M28 26 L18 36 L26 34Z M32 26 L42 36 L34 34Z" opacity=".85"/><circle cx="30" cy="22" r="6"/></svg>';
+
+/* ---------- Anzeige ---------- */
+const listEl = document.getElementById('list');
+let all = [];
+let lastFocus = null;
+
+function render(){
+  listEl.textContent = '';
+  let free = 0, k = 0;
+  SECTIONS.forEach(sec => {
+    const s = el('section','sec');
+    s.append(el('h2', null, sec.name));
+    const g = el('div','gifts');
+    const items = sec.items.slice().sort((a,b) => (!OWNER && reserved[a.id] != null) - (!OWNER && reserved[b.id] != null));
+    items.forEach(item => {
+      const taken = !OWNER && reserved[item.id] != null;
+      if(!taken) free++;
+      const w = WRAPS[(k++) % WRAPS.length];
+      const b = el('button','gift' + (taken ? ' sealed' : ''));
+      b.type = 'button'; b.dataset.id = item.id;
+      b.setAttribute('aria-label', item.title + (taken ? ', reserviert' : ''));
+      const box = el('span','box pat' + ((k-1) % 5));
+      box.style.setProperty('--p', w[0]); box.style.setProperty('--r', w[1]);
+      const lid = el('span','lid');
+      const bow = el('span'); bow.innerHTML = BOW;
+      const tag = el('span','tagl'); tag.append(el('b', null, item.title), el('span', null, metaText(item)));
+      box.append(lid, bow.firstChild, tag);
+      b.append(box);
+      if(taken) b.append(el('span','sash','Reserviert'));
+      b.onclick = () => openGift(item, b);
+      g.append(b);
+    });
+    s.append(g); listEl.append(s);
+  });
+
+  document.getElementById('lede').textContent = OWNER
+    ? 'Das ist deine Ansicht. Du siehst hier nie, was reserviert wurde, lass dich überraschen.'
+    : 'Such dir ein Päckchen aus und tippe es an. Gibt es mehrere Varianten, suchst du eine aus. Mit „Das schenk ich“ ist das Geschenk für alle anderen gesperrt.';
+  const top = document.getElementById('top'); top.textContent = '';
+  if(!OWNER){
+    const r = el('button','btn red','Überrasch mich'); r.type = 'button';
+    r.onclick = surprise; top.append(r);
+  }
+  document.getElementById('hint').textContent = OWNER
+    ? all.length + ' Geschenke liegen unterm Baum.'
+    : 'Luis sieht diese Seite ohne jede Markierung. Er erfährt nie, wer was reserviert hat. ' + free + ' von ' + all.length + ' Geschenken sind noch frei.';
+}
+
+function days(){
+  const now = new Date(), x = new Date(now.getFullYear(), 11, 24);
+  const d = Math.ceil((x - now) / 864e5);
+  const box = document.getElementById('days');
+  if(d < 0) return;
+  box.append(el('span','days', d === 0 ? 'Heute ist Heiligabend' : d === 1 ? 'Noch 1 Tag bis Heiligabend' : 'Noch ' + d + ' Tage bis Heiligabend'));
+}
+
+/* ---------- Anhänger (Detailansicht) ---------- */
+const veil = document.getElementById('veil'), sbody = document.getElementById('sbody');
+function openGift(item, trigger){
+  trigger.classList.add('pop'); lastFocus = trigger;
+  setTimeout(() => { trigger.classList.remove('pop'); showSheet(item); }, 380);
+}
+function showSheet(item){
+  sbody.textContent = '';
+  const takenByAnyone = !OWNER && reserved[item.id] != null;
+  const takenByMe = takenByAnyone && mine[item.id] === true;
+  const multi = item.opts.length > 1;
+  let chosen = takenByAnyone ? reserved[item.id] : 0;
+  const h = el('h3', null, item.title); h.id = 'st';
+  sbody.append(h, el('p','sub', item.sub || ''));
+  const ul = el('ul','opts');
+  const msg = el('p','says'); msg.hidden = true;
+  item.opts.forEach((o, i) => {
+    const li = el('li','opt');
+    const pick = multi && !OWNER && !takenByAnyone;
+    if(pick){
+      li.classList.add('pick'); if(i === chosen) li.classList.add('sel');
+      const r = el('input'); r.type = 'radio'; r.name = 'o'; r.checked = i === chosen; r.setAttribute('aria-label', o.n);
+      r.onchange = () => { chosen = i; ul.querySelectorAll('.opt').forEach((x, j) => x.classList.toggle('sel', j === i)); };
+      li.append(r);
+      li.onclick = e => { if(e.target.tagName !== 'A' && e.target !== r){ r.checked = true; r.onchange(); } };
+    }
+    if(takenByAnyone && i === chosen) li.classList.add('sel');
+    const tx = el('div');
+    const line = el('div'); line.append(el('span','on', o.n));
+    if(o.ps) line.append(el('span','op', o.ps));
+    tx.append(line);
+    if(o.nt) tx.append(el('span','nt', o.nt));
+    if(o.u && /^https:\/\//.test(o.u)){
+      const a = el('a', null, 'Im Shop ansehen'); a.href = o.u; a.target = '_blank'; a.rel = 'noopener noreferrer'; tx.append(a);
+    }
+    li.append(tx); ul.append(li);
+  });
+  sbody.append(ul);
+  if(!OWNER){
+    const acts = el('div','acts');
+    if(takenByMe){
+      acts.append(el('p','says','Du schenkst das. Für alle anderen ist es gesperrt.'));
+      const u = el('button','btn ink','Rückgängig'); u.type = 'button';
+      u.onclick = async () => {
+        u.disabled = true;
+        const ok = await unreserveWish(item.id);
+        if(ok){ closeSheet(); render(); }
+        else { msg.hidden = false; msg.textContent = 'Konnte nicht rückgängig gemacht werden. Lade die Seite neu und versuch es nochmal.'; u.disabled = false; }
+      };
+      acts.append(u);
+    } else if(takenByAnyone){
+      acts.append(el('p','says','Ist schon vergeben. Such dir einen anderen Wunsch aus.'));
+    } else {
+      const b = el('button','btn red','Das schenk ich'); b.type = 'button';
+      b.onclick = async () => {
+        b.disabled = true;
+        const ok = await reserveWish(item.id, chosen);
+        if(ok){ closeSheet(); render(); celebrate(); chime(); }
+        else {
+          reserved[item.id] = chosen; // jemand war schneller, Stand übernehmen
+          msg.hidden = false; msg.textContent = 'Gerade eben vergeben, such dir einen anderen aus.';
+          b.disabled = true; b.remove();
+        }
+      };
+      acts.append(b);
+    }
+    sbody.append(acts);
+    sbody.append(msg);
+  }
+  veil.classList.add('on');
+  document.getElementById('x').focus();
+}
+function closeSheet(){ veil.classList.remove('on'); if(lastFocus && document.contains(lastFocus)) lastFocus.focus(); }
+document.getElementById('x').onclick = closeSheet;
+veil.onclick = e => { if(e.target === veil) closeSheet(); };
+addEventListener('keydown', e => { if(e.key === 'Escape' && veil.classList.contains('on')) closeSheet(); });
+
+function surprise(){
+  const free = all.filter(i => reserved[i.id] == null);
+  if(!free.length) return;
+  const pick = free[Math.floor(Math.random() * free.length)];
+  const b = listEl.querySelector('[data-id="' + pick.id + '"]');
+  if(!b) return;
+  b.scrollIntoView({ behavior:'smooth', block:'center' });
+  b.classList.add('shake');
+  setTimeout(() => { b.classList.remove('shake'); openGift(pick, b); }, 700);
+}
+
+/* ---------- Schnee, Konfetti ---------- */
+const cv = document.getElementById('snow'), cx = cv.getContext('2d');
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W = 0, H = 0, flakes = [], bits = [];
+function size(){ W = cv.width = innerWidth; H = cv.height = innerHeight; }
+addEventListener('resize', size); size();
+for(let i = 0; i < 60; i++) flakes.push({ x:Math.random()*innerWidth, y:Math.random()*innerHeight, r:Math.random()*2.2+.8, v:Math.random()*.7+.35, s:Math.random()*6.28 });
+function celebrate(){ if(still) return; for(let i = 0; i < 50; i++) bits.push({ x:innerWidth/2, y:innerHeight*.6, vx:(Math.random()-.5)*9, vy:-Math.random()*10-2, l:75, c:['#e8b84a','#c8283a','#1f9b64','#f6ecd6'][i%4] }); }
+function frame(){
+  cx.clearRect(0,0,W,H);
+  cx.fillStyle = '#fff';
+  flakes.forEach(f => { f.y += f.v; f.s += .02; f.x += Math.sin(f.s)*.4; if(f.y > H + 4){ f.y = -4; f.x = Math.random()*W; }
+    cx.globalAlpha = .85; cx.beginPath(); cx.arc(f.x, f.y, f.r, 0, 7); cx.fill(); });
+  bits = bits.filter(b => b.l > 0);
+  bits.forEach(b => { b.x += b.vx; b.y += b.vy; b.vy += .35; b.l--; cx.globalAlpha = b.l/75; cx.fillStyle = b.c; cx.fillRect(b.x, b.y, 7, 4); });
+  cx.globalAlpha = 1;
+  requestAnimationFrame(frame);
+}
+if(!still) frame();
+
+/* ---------- Ton: Jingle Bells (selbst erzeugt, gemeinfrei) und Glöckchen ---------- */
+const N = { C:261.63, D:293.66, E:329.63, F:349.23, G:392.0 };
+const SONG = [['E',1],['E',1],['E',2],['E',1],['E',1],['E',2],['E',1],['G',1],['C',1.5],['D',.5],['E',4],
+  ['F',1],['F',1],['F',1.5],['F',.5],['F',1],['E',1],['E',1],['E',.5],['E',.5],['E',1],['D',1],['D',1],['E',1],['D',2],['G',2]];
+let ac = null, playing = false, timer = null;
+function ctx(){ try { if(!ac) ac = new (window.AudioContext || window.webkitAudioContext)(); if(ac.state === 'suspended') ac.resume(); return ac; } catch(e) { return null; } }
+function playSong(){
+  const beat = .4; let t = ac.currentTime + .05;
+  SONG.forEach(([n, d]) => {
+    const o = ac.createOscillator(), g = ac.createGain();
+    o.type = 'triangle'; o.frequency.value = N[n];
+    g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.11, t + .02);
+    g.gain.exponentialRampToValueAtTime(.001, t + d*beat*.95);
+    o.connect(g).connect(ac.destination); o.start(t); o.stop(t + d*beat);
+    t += d*beat;
+  });
+  return (t - ac.currentTime + 1.5) * 1000;
+}
+function loop(){ if(!playing) return; timer = setTimeout(loop, playSong()); }
+function chime(){
+  const a = ctx(); if(!a) return;
+  [659.25, 783.99, 1046.5].forEach((f, i) => {
+    const t = a.currentTime + i * .11, o = a.createOscillator(), g = a.createGain();
+    o.type = 'sine'; o.frequency.value = f;
+    g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.16, t + .01); g.gain.exponentialRampToValueAtTime(.001, t + .7);
+    o.connect(g).connect(a.destination); o.start(t); o.stop(t + .75);
+  });
+}
+const mb = document.getElementById('music');
+mb.onclick = () => {
+  if(!ctx()){ mb.textContent = 'Musik geht hier nicht'; return; }
+  playing = !playing; clearTimeout(timer);
+  mb.textContent = playing ? 'Musik aus' : 'Musik an';
+  mb.setAttribute('aria-pressed', String(playing));
+  if(playing) loop();
+};
+
+/* ---------- Reservieren (Supabase) ---------- */
+async function reserveWish(id, optionIndex){
+  if(!sb) return false;
+  const { data, error } = await sb.rpc('reserve_wish', { p_wish_id: id, p_option_index: optionIndex, p_token: myToken() });
+  if(error){ console.error(error); return false; }
+  if(data === true){ reserved[id] = optionIndex; mine[id] = true; saveMine(); return true; }
+  return false;
+}
+async function unreserveWish(id){
+  if(!sb) return false;
+  const { data, error } = await sb.rpc('unreserve_wish', { p_wish_id: id, p_token: myToken() });
+  if(error){ console.error(error); return false; }
+  if(data === true){ delete reserved[id]; delete mine[id]; saveMine(); return true; }
+  return false;
+}
+function applyChange(payload){
+  if(payload.eventType === 'DELETE') delete reserved[payload.old.wish_id];
+  else reserved[payload.new.wish_id] = payload.new.option_index;
+  render();
+}
+
+/* ---------- Start ---------- */
+async function init(){
+  days();
+  let cfg = { isOwner: location.hash === '#luis' };
+  try {
+    const r = await fetch('/api/config' + location.search, { cache:'no-store' });
+    if(r.ok) cfg = await r.json();
+  } catch(e) { /* kein Backend erreichbar (z. B. lokale Vorschau ohne vercel dev) */ }
+  OWNER = !!cfg.isOwner;
+
+  try {
+    const wr = await fetch('wishes.json', { cache:'no-store' });
+    SECTIONS = await wr.json();
+  } catch(e) {
+    document.getElementById('hint').textContent = 'Die Wunschliste konnte nicht geladen werden.';
+    return;
+  }
+  all = SECTIONS.flatMap(s => s.items);
+
+  if(!OWNER && cfg.supabaseUrl && cfg.supabaseAnonKey){
+    sb = supabase.createClient(cfg.supabaseUrl, cfg.supabaseAnonKey, { auth:{ persistSession:false } });
+    try {
+      const { data, error } = await sb.from('reservations').select('wish_id,option_index');
+      if(!error && data) data.forEach(row => { reserved[row.wish_id] = row.option_index; });
+    } catch(e) {}
+    sb.channel('reservations-changes')
+      .on('postgres_changes', { event:'*', schema:'public', table:'reservations' }, applyChange)
+      .subscribe();
+  }
+  render();
+}
+init();
+</script>
+</body>
+</html>
