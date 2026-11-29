@@ -8,7 +8,7 @@
     { "id": "tasche", "title": "Skitasche mit Rollen", "sub": "Such dir eine von drei Taschen aus", "opts": [
       { "n": "Untrakt Ski Roller Tasche, Tintenblau", "p": 79.99, "ps": "79,99 €", "nt": "Ausziehbar von 175 bis 195 cm, statt 205 € reduziert bei Sportpursuit. Verkauft sich schnell.", "u": "https://www.sportpursuit.de/catalog/product/view/id/4331653" },
       { "n": "Völkl Rolling Double Ski Bag 185 cm, grau", "p": 134.99, "ps": "134,99 €", "nt": "Skitreff, plus Versand. Im Black Winter Sale 10 % extra im Warenkorb.", "u": "https://www.skitreff.de/voelkl-rolling-double-ski-bag-185cm-skitasche-mit-rollen-grau-143106-798231" },
-      { "n": "Armada Stibbs 4 Pair Ski Roller, black afterglow", "nt": "Snowleader. Platz für 4 Paar Ski, Preis im Shop.", "u": "https://www.snowleader.de/de/stibbs-4-pair-ski-roller-black-afterglow-ARMA00473.html" }
+      { "n": "Armada Stibbs 4 Pair Ski Roller, black afterglow", "p": 149.90, "ps": "149,90 €", "nt": "Snowleader. Platz für 4 Paar Ski.", "u": "https://www.snowleader.de/de/stibbs-4-pair-ski-roller-black-afterglow-ARMA00473.html" }
     ]},
     { "id": "panzer", "title": "Rückenprotektor", "sub": "Zum Skifahren", "opts": [
       { "n": "Ski-Protektoren für Herren", "nt": "Auswahl bei Bergfreunde, Größe vorher klären", "u": "https://www.bergfreunde.de/ski-protektoren/fuer--maenner/" }
@@ -29,21 +29,35 @@
       { "n": "Unterziehhandschuhe von Bergfreunde", "nt": "Liner verschiedener Marken", "u": "https://www.bergfreunde.de/handschuhe/konstruktion--unterziehhandschuhe/" }
     ]},
     { "id": "socken", "title": "Skisocken", "sub": "Gern mehrere Paar", "opts": [
-      { "n": "Falke SK7 Race Herren Kniestrümpfe, schwarz", "nt": "Größe bei Luis erfragen, Preis im Shop", "u": "https://www.falke.com/de_de/p/sk7-race-herren-skiing-kniestruempfe/16101_3000/" },
+      { "n": "Falke SK7 Race Herren Kniestrümpfe, schwarz", "p": 32, "ps": "32 €", "nt": "Größe bei Luis erfragen", "u": "https://www.falke.com/de_de/p/sk7-race-herren-skiing-kniestruempfe/16101_3000/" },
       { "n": "Andere Skisocken für Herren", "nt": "Auswahl bei Bergfreunde", "u": "https://www.bergfreunde.de/skisocken/fuer--maenner/" }
     ]}
   ]},
   { "name": "Warm halten", "items": [
     { "id": "helium", "title": "Peak Performance Helium Hybrid Jacke", "sub": "Daunenjacke mit Kapuze", "opts": [
-      { "n": "Helium Hybrid Hooded Jacket bei Ski-Outlet", "nt": "Größe und Farbe bei Luis erfragen, Preis im Shop", "u": "https://www.ski-outlet.de/helium-hybrid-hooded-jacket-men.html" }
+      { "n": "Helium Hybrid Hooded Jacket bei Ski-Outlet", "p": 139.95, "ps": "139,95 €", "nt": "Größe und Farbe bei Luis erfragen", "u": "https://www.ski-outlet.de/helium-hybrid-hooded-jacket-men.html" }
     ]},
-    { "id": "fleece", "title": "Fleeceweste", "sub": "Decathlon MH100, schwarz", "opts": [
-      { "n": "Fleeceweste Herren MH100, schwarz", "nt": "Größe bei Luis erfragen, Preis im Shop", "u": "https://www.decathlon.de/p/fleeceweste-herren-wandern-mh100-schwarz/12483/c1c344m8189216" }
+    { "id": "fleece", "title": "Fleeceweste", "sub": "Such dir eine von zwei aus", "opts": [
+      { "n": "Fleeceweste Herren MH100, schwarz, neu", "p": 15, "ps": "15 €", "nt": "Decathlon. Größe bei Luis erfragen", "u": "https://www.decathlon.de/p/fleeceweste-herren-wandern-mh100-schwarz/12483/c1c344m8189216" },
+      { "n": "Peak Performance Weste, gebraucht, Zustand Gut, Größe M", "p": 50, "ps": "50,00 €", "nt": "Vinted, inkl. Käuferschutz-Gebühr 53,20 € insgesamt. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/7837680406-peak-performance-weste" }
     ]}
   ]},
   { "name": "Für jeden Tag", "items": [
-    { "id": "pulli", "title": "Peak Performance Pullover, schwarz", "sub": "", "opts": [
-      { "n": "Pullover und Sweats bei SportScheck", "u": "https://www.sportscheck.com/peak-performance/pullover-sweats/" }
+    { "id": "whoop", "title": "WHOOP Peak 5.0", "sub": "Fitness-Tracker, inkl. Armband, PowerPack und 12 Monate Mitgliedschaft", "opts": [
+      { "n": "WHOOP Peak 5.0 bei Healf, inkl. Armband, PowerPack und 12 Monate Mitgliedschaft", "p": 219.00, "ps": "219,00 € statt 264,00 €", "nt": "Nur noch geringer Bestand im EU-Lager", "u": "https://de.healf.com/products/whoop-peak-50?variant=46286472052975" }
+    ]},
+    { "id": "jacke", "title": "Jacke, Größe M", "sub": "Vinted, gebraucht, such dir eine aus", "opts": [
+      { "n": "La Martina Zipper", "p": 26, "ps": "26,00 €", "nt": "Zustand Sehr gut. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10785602540-la-martina-zipper-grosse-m" },
+      { "n": "La Martina Porsche Polo Team Jacke, grau", "p": 54.99, "ps": "54,99 €", "nt": "Zustand Sehr gut. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10997939436-la-martina-porsche-polo-team-jacke-grosse-m-grau-vintage-y2k-nr610" },
+      { "n": "Daniel Hechter Fleecejacke", "p": 25, "ps": "25,00 €", "nt": "Zustand Sehr gut. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/11005159025-daniel-hechter-herren-fleecejacke-gr-m" },
+      { "n": "Nike Jacke, grau", "p": 10, "ps": "10,00 €", "nt": "Zustand Sehr gut. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/11019490520-nike-jacke" },
+      { "n": "Peak Performance Zip-up Hoodie", "p": 30, "ps": "30,00 €", "nt": "Zustand Sehr gut. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10634569023-peak-performance-zip-up-hoodie-mens" },
+      { "n": "Peak Performance Zipper, navy", "p": 30, "ps": "30,00 €", "nt": "Zustand Gut. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/6461113323-peak-performance-zipper" },
+      { "n": "Peak Performance Sweatjacke, khaki", "p": 18, "ps": "18,00 €", "nt": "Zustand Gut. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/9975986639-sweatjacke-peak-performance-gr-m" },
+      { "n": "Peak Performance Hoodie, dunkelblau", "p": 20, "ps": "20,00 €", "nt": "Zustand Sehr gut. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10529354833-peak-performance-hoodie-herren-gr-m-dunkelblau-mit-logo" }
+    ]},
+    { "id": "jogger", "title": "Jogginghose: Nike Open-Leg", "sub": "Vinted, gebraucht, grau", "opts": [
+      { "n": "Nike Open-Leg-Jogger, grau", "p": 20, "ps": "20,00 €", "nt": "Zustand Sehr gut. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10992267007-graue-open-leg-nike-jogger" }
     ]}
   ]}
 ]
