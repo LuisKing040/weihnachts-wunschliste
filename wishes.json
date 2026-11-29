@@ -45,19 +45,35 @@
   { "name": "Für jeden Tag", "items": [
     { "id": "whoop", "title": "WHOOP Peak 5.0", "sub": "Fitness-Tracker, inkl. Armband, PowerPack und 12 Monate Mitgliedschaft", "opts": [
       { "n": "WHOOP Peak 5.0 bei Healf, inkl. Armband, PowerPack und 12 Monate Mitgliedschaft", "p": 219.00, "ps": "219,00 € statt 264,00 €", "nt": "Nur noch geringer Bestand im EU-Lager", "u": "https://de.healf.com/products/whoop-peak-50?variant=46286472052975" }
+    ]}
+  ]},
+  { "name": "Kleidung (Vinted)", "items": [
+    { "id": "jacke-lamartina-zip", "title": "La Martina Zipper", "sub": "Vinted, Größe M, Zustand: Sehr gut", "opts": [
+      { "n": "La Martina Zipper, Größe M", "p": 26, "ps": "26,00 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10785602540-la-martina-zipper-grosse-m" }
     ]},
-    { "id": "jacke", "title": "Jacke, Größe M", "sub": "Vinted, gebraucht, such dir eine aus", "opts": [
-      { "n": "La Martina Zipper", "p": 26, "ps": "26,00 €", "nt": "Zustand Sehr gut. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10785602540-la-martina-zipper-grosse-m" },
-      { "n": "La Martina Porsche Polo Team Jacke, grau", "p": 54.99, "ps": "54,99 €", "nt": "Zustand Sehr gut. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10997939436-la-martina-porsche-polo-team-jacke-grosse-m-grau-vintage-y2k-nr610" },
-      { "n": "Daniel Hechter Fleecejacke", "p": 25, "ps": "25,00 €", "nt": "Zustand Sehr gut. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/11005159025-daniel-hechter-herren-fleecejacke-gr-m" },
-      { "n": "Nike Jacke, grau", "p": 10, "ps": "10,00 €", "nt": "Zustand Sehr gut. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/11019490520-nike-jacke" },
-      { "n": "Peak Performance Zip-up Hoodie", "p": 30, "ps": "30,00 €", "nt": "Zustand Sehr gut. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10634569023-peak-performance-zip-up-hoodie-mens" },
-      { "n": "Peak Performance Zipper, navy", "p": 30, "ps": "30,00 €", "nt": "Zustand Gut. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/6461113323-peak-performance-zipper" },
-      { "n": "Peak Performance Sweatjacke, khaki", "p": 18, "ps": "18,00 €", "nt": "Zustand Gut. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/9975986639-sweatjacke-peak-performance-gr-m" },
-      { "n": "Peak Performance Hoodie, dunkelblau", "p": 20, "ps": "20,00 €", "nt": "Zustand Sehr gut. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10529354833-peak-performance-hoodie-herren-gr-m-dunkelblau-mit-logo" }
+    { "id": "jacke-lamartina-porsche", "title": "La Martina Porsche Polo Team Jacke", "sub": "Vinted, grau, Größe M, Zustand: Sehr gut", "opts": [
+      { "n": "La Martina Porsche Polo Team Jacke, grau, Größe M", "p": 54.99, "ps": "54,99 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10997939436-la-martina-porsche-polo-team-jacke-grosse-m-grau-vintage-y2k-nr610" }
     ]},
-    { "id": "jogger", "title": "Jogginghose: Nike Open-Leg", "sub": "Vinted, gebraucht, grau", "opts": [
-      { "n": "Nike Open-Leg-Jogger, grau", "p": 20, "ps": "20,00 €", "nt": "Zustand Sehr gut. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10992267007-graue-open-leg-nike-jogger" }
+    { "id": "jacke-danielhechter", "title": "Daniel Hechter Fleecejacke", "sub": "Vinted, Größe M, Zustand: Sehr gut", "opts": [
+      { "n": "Daniel Hechter Fleecejacke, Größe M", "p": 25, "ps": "25,00 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/11005159025-daniel-hechter-herren-fleecejacke-gr-m" }
+    ]},
+    { "id": "jacke-nike", "title": "Nike Jacke", "sub": "Vinted, grau, Größe M, Zustand: Sehr gut", "opts": [
+      { "n": "Nike Jacke, grau, Größe M", "p": 10, "ps": "10,00 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/11019490520-nike-jacke" }
+    ]},
+    { "id": "jacke-pp-hoodie-zip", "title": "Peak Performance Zip-up Hoodie", "sub": "Vinted, Größe M, Zustand: Sehr gut", "opts": [
+      { "n": "Peak Performance Zip-up Hoodie, Größe M", "p": 30, "ps": "30,00 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10634569023-peak-performance-zip-up-hoodie-mens" }
+    ]},
+    { "id": "jacke-pp-zipper-navy", "title": "Peak Performance Zipper", "sub": "Vinted, navy, Größe M, Zustand: Gut", "opts": [
+      { "n": "Peak Performance Zipper, navy, Größe M", "p": 30, "ps": "30,00 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/6461113323-peak-performance-zipper" }
+    ]},
+    { "id": "jacke-pp-sweat-khaki", "title": "Peak Performance Sweatjacke", "sub": "Vinted, khaki, Größe M, Zustand: Gut", "opts": [
+      { "n": "Peak Performance Sweatjacke, khaki, Größe M", "p": 18, "ps": "18,00 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/9975986639-sweatjacke-peak-performance-gr-m" }
+    ]},
+    { "id": "jacke-pp-hoodie-blau", "title": "Peak Performance Hoodie", "sub": "Vinted, dunkelblau, Größe M, Zustand: Sehr gut", "opts": [
+      { "n": "Peak Performance Hoodie, dunkelblau, Größe M", "p": 20, "ps": "20,00 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10529354833-peak-performance-hoodie-herren-gr-m-dunkelblau-mit-logo" }
+    ]},
+    { "id": "jogger-nike", "title": "Nike Open-Leg-Jogger", "sub": "Vinted, grau, Größe M, Zustand: Sehr gut", "opts": [
+      { "n": "Nike Open-Leg-Jogger, grau, Größe M", "p": 20, "ps": "20,00 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10992267007-graue-open-leg-nike-jogger" }
     ]}
   ]}
 ]
