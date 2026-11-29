@@ -76,3 +76,7 @@ grant execute on function unreserve_wish(text, text) to anon;
 -- Realtime: Änderungen an reservations live an alle offenen Seiten schicken.
 -- (reservation_tokens bleibt bewusst außen vor, damit kein Token je gesendet wird.)
 alter publication supabase_realtime add table reservations;
+
+-- Ohne REPLICA IDENTITY FULL schickt Postgres bei DELETE keine Zeilendaten mit,
+-- dann wüsste kein anderes offenes Fenster, welcher wish_id wieder frei wurde.
+alter table reservations replica identity full;
