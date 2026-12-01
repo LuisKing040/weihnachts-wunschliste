@@ -1,5 +1,5 @@
 [
-  { "name": "Auf der Piste", "items": [
+  { "name": "Ski & Wintersport", "items": [
     { "id": "ski", "title": "Ski: Head Supershape", "sub": "Länge ca. 170 cm, vorher klären", "opts": [
       { "n": "e-Speed neu, Modell 2024 mit Bindung PRD 12, Montage gratis", "p": 429.90, "ps": "429,90 €", "nt": "Händler sport-robl (AT), plus 29,90 € Versand", "u": "https://www.head.com/en/product/supershape-e-speed-313325-set" },
       { "n": "e-Speed Premium gebraucht, 170 cm, mit Bindung", "p": 339, "ps": "339 €", "nt": "second-ski, gewerblich, plus 14,99 € Versand. Preisvorschlag möglich.", "u": "https://www.ebay.de/itm/117196283449" },
@@ -15,6 +15,9 @@
       { "n": "Oakley Sphaera 9403-0536, matt schwarz, Prizm polarisiert, gebraucht", "p": 124.99, "ps": "124,99 €", "nt": "Gewerblicher Verkäufer, plus 12,99 € Versand", "u": "https://www.ebay.de/itm/189032979653" },
       { "n": "Oakley Sutro Lite, schwarz, Prizm, gebraucht", "p": 75, "ps": "75 €", "nt": "Privatverkäufer, plus 6,19 € Versand. Ähnlicher Look, günstiger.", "u": "https://www.ebay.de/itm/267849068518" }
     ]},
+    { "id": "skibrille-polarpursuit", "title": "Polar Pursuit AXYS 01 Skibrille", "sub": "Magnetisches Wechselsystem, Black-Mirror- plus klare Scheibe", "opts": [
+      { "n": "AXYS 01 bei Polar Pursuit", "p": 135, "ps": "135 CAD statt 150 CAD", "nt": "Preis in kanadischen Dollar, Versand und Zoll aus Kanada vorher prüfen", "u": "https://polarpursuit.com/de/products/axys-01" }
+    ]},
     { "id": "hestra", "title": "Dicke Handschuhe: Hestra Heli Ski", "sub": "Leder, mit Stulpe. Größe vorher klären", "opts": [
       { "n": "Hestra Army Leather Heli 3 Finger, dark blue, neu", "p": 107, "ps": "107 €", "nt": "aktivwinter, auf Lager, Größen 8 bis 11", "u": "https://aktivwinter.de/hestra-army-leather-heli-3-finger-skihandschuhe-dark-blue" },
       { "n": "Hestra Army Leather Heli Ski, 5 Finger, neu", "p": 122.35, "ps": "122,35 €", "nt": "Händler sportexpress, Versand gratis. Link schickt Luis." },
@@ -28,23 +31,16 @@
     { "id": "socken", "title": "Skisocken", "sub": "Gern mehrere Paar", "opts": [
       { "n": "Falke SK7 Race Herren Kniestrümpfe, schwarz", "p": 32, "ps": "32 €", "nt": "Größe bei Luis erfragen", "u": "https://www.falke.com/de_de/p/sk7-race-herren-skiing-kniestruempfe/16101_3000/" },
       { "n": "Andere Skisocken für Herren", "nt": "Auswahl bei Bergfreunde", "u": "https://www.bergfreunde.de/skisocken/fuer--maenner/" }
-    ]}
-  ]},
-  { "name": "Warm halten", "items": [
+    ]},
     { "id": "helium", "title": "Peak Performance Helium Hybrid Jacke", "sub": "Daunenjacke mit Kapuze", "opts": [
       { "n": "Helium Hybrid Hooded Jacket bei Ski-Outlet", "p": 139.95, "ps": "139,95 €", "nt": "Größe und Farbe bei Luis erfragen", "u": "https://www.ski-outlet.de/helium-hybrid-hooded-jacket-men.html" }
-    ]},
+    ]}
+  ]},
+  { "name": "Jacken, Hoodies & Strick", "items": [
     { "id": "fleece", "title": "Fleeceweste", "sub": "Such dir eine von zwei aus", "opts": [
       { "n": "Fleeceweste Herren MH100, schwarz, neu", "p": 15, "ps": "15 €", "nt": "Decathlon. Größe bei Luis erfragen", "u": "https://www.decathlon.de/p/fleeceweste-herren-wandern-mh100-schwarz/12483/c1c344m8189216" },
       { "n": "Peak Performance Weste, gebraucht, Zustand Gut, Größe M", "p": 50, "ps": "50,00 €", "nt": "Vinted, inkl. Käuferschutz-Gebühr 53,20 € insgesamt. Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/7837680406-peak-performance-weste" }
-    ]}
-  ]},
-  { "name": "Für jeden Tag", "items": [
-    { "id": "whoop", "title": "WHOOP Peak 5.0", "sub": "Fitness-Tracker, inkl. Armband, PowerPack und 12 Monate Mitgliedschaft", "opts": [
-      { "n": "WHOOP Peak 5.0 bei Healf, inkl. Armband, PowerPack und 12 Monate Mitgliedschaft", "p": 219.00, "ps": "219,00 € statt 264,00 €", "nt": "Nur noch geringer Bestand im EU-Lager", "u": "https://de.healf.com/products/whoop-peak-50?variant=46286472052975" }
-    ]}
-  ]},
-  { "name": "Kleidung (Vinted)", "items": [
+    ]},
     { "id": "jacke-lamartina-zip", "title": "La Martina Zipper", "sub": "Vinted, Größe M, Zustand: Sehr gut", "opts": [
       { "n": "La Martina Zipper, Größe M", "p": 26, "ps": "26,00 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10785602540-la-martina-zipper-grosse-m" }
     ]},
@@ -69,9 +65,17 @@
     { "id": "jacke-pp-hoodie-blau", "title": "Peak Performance Hoodie", "sub": "Vinted, dunkelblau, Größe M, Zustand: Sehr gut", "opts": [
       { "n": "Peak Performance Hoodie, dunkelblau, Größe M", "p": 20, "ps": "20,00 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10529354833-peak-performance-hoodie-herren-gr-m-dunkelblau-mit-logo" }
     ]},
-    { "id": "jogger-nike", "title": "Nike Open-Leg-Jogger", "sub": "Vinted, grau, Größe M, Zustand: Sehr gut", "opts": [
-      { "n": "Nike Open-Leg-Jogger, grau, Größe M", "p": 20, "ps": "20,00 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10992267007-graue-open-leg-nike-jogger" }
+    { "id": "jacke-pp-hoodie-zip-navy", "title": "Peak Performance Hoodie mit Zip", "sub": "Vinted, navy, Größe M, Zustand: Sehr gut", "opts": [
+      { "n": "Peak Performance Hoodie mit Zip, navy, Größe M", "p": 40, "ps": "40,00 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/9460206463-hoodie-mit-zip-von-peak-performance-in-grm" }
     ]},
+    { "id": "jacke-woolrich", "title": "Woolrich Wollstrickjacke", "sub": "Vinted, braun, Zustand: Sehr gut", "opts": [
+      { "n": "Woolrich Wollstrickjacke, braun", "p": 50, "ps": "50,00 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/1069620321-woolrich-wollstrickjacke" }
+    ]},
+    { "id": "pullover-jjrebel", "title": "JJ Rebel Pullover JREBLOGAN", "sub": "Grau, neu. Größe wählt der Schenker", "opts": [
+      { "n": "JJ Rebel Pullover JREBLOGAN, grau", "p": 19.90, "ps": "19,90 € statt 24,90 €", "nt": "About You", "u": "https://www.aboutyou.de/p/jj-rebel/pullover-jreblogan-32199868" }
+    ]}
+  ]},
+  { "name": "Hosen & Jeans", "items": [
     { "id": "jeans-jacobcohen", "title": "Jacob Cohën Jeans", "sub": "Vinted, blau, W32 | DE 48, Zustand: Gut", "opts": [
       { "n": "Jacob Cohën Jeans, blau, W32 | DE 48", "p": 40, "ps": "40,00 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/8842877737-jacob-cohen-jeans" }
     ]},
@@ -80,6 +84,31 @@
     ]},
     { "id": "jeans-replay", "title": "Replay Jeans", "sub": "Vinted, 32/34, blau, W32 | DE 48, Zustand: Gut", "opts": [
       { "n": "Replay Jeans, 32/34, blau, W32 | DE 48", "p": 12, "ps": "12,00 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10865394686-jeans-replay-3234" }
+    ]},
+    { "id": "jeans-tommyhilfiger-navy", "title": "Tommy Hilfiger Jeans", "sub": "Vinted, blau/marineblau, W32 L30, Zustand: Sehr gut", "opts": [
+      { "n": "Tommy Hilfiger Jeans, blau/marineblau, W32 L30", "p": 22, "ps": "22,00 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/11023440896-tommy-hilfiger-jeans-blau-herren-w32-l30" }
+    ]},
+    { "id": "jeans-levis511", "title": "Levi's 511 Slim Fit Jeans", "sub": "Vinted, weiß, W32 | DE 48 (L32), Zustand: Sehr gut", "opts": [
+      { "n": "Levi's 511 Slim Fit Jeans, weiß, W32 | DE 48 (L32)", "p": 40, "ps": "40,00 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/11038307037-wunderschone-strahlend-weisse-levis-511-slim-fit-jeans" }
+    ]},
+    { "id": "jogger-nike", "title": "Nike Open-Leg-Jogger", "sub": "Vinted, grau, Größe M, Zustand: Sehr gut", "opts": [
+      { "n": "Nike Open-Leg-Jogger, grau, Größe M", "p": 20, "ps": "20,00 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10992267007-graue-open-leg-nike-jogger" }
+    ]}
+  ]},
+  { "name": "Mützen & Accessoires", "items": [
+    { "id": "muetze-pp", "title": "Peak Performance Mütze", "sub": "Vinted, schwarz, Einheitsgröße, Zustand: Sehr gut", "opts": [
+      { "n": "Peak Performance Mütze, schwarz, Einheitsgröße", "p": 13, "ps": "13,00 €", "nt": "Einzelstück, kann schon weg sein.", "u": "https://www.vinted.de/items/10873383950-peak-performance-mutze" }
+    ]}
+  ]},
+  { "name": "Sonnenbrillen", "items": [
+    { "id": "sonnenbrille", "title": "Sonnenbrille", "sub": "Such dir eine von zwei aus", "opts": [
+      { "n": "Oakley Belleville, Pearl White", "p": 135.95, "ps": "135,95 €", "nt": "Aktuell ausverkauft, Benachrichtigung bei Zalando aktivierbar", "u": "https://www.zalando.de/oakley-belleville-unisex-sonnenbrille-pearl-white-oa344e0em-a11.html" },
+      { "n": "CHIMI Flash Sunglasses, grau", "p": 79.50, "ps": "79,50 € statt 159,00 €", "nt": "Limitiert, Versand 14,90 € – Versand nach Deutschland vorher prüfen", "u": "https://littleamericastore.com/products/flash-sunglasses-grey" }
+    ]}
+  ]},
+  { "name": "Technik", "items": [
+    { "id": "whoop", "title": "WHOOP Peak 5.0", "sub": "Fitness-Tracker, inkl. Armband, PowerPack und 12 Monate Mitgliedschaft", "opts": [
+      { "n": "WHOOP Peak 5.0 bei Healf, inkl. Armband, PowerPack und 12 Monate Mitgliedschaft", "p": 219.00, "ps": "219,00 € statt 264,00 €", "nt": "Nur noch geringer Bestand im EU-Lager", "u": "https://de.healf.com/products/whoop-peak-50?variant=46286472052975" }
     ]}
   ]}
 ]
